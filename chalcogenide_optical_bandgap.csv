@@ -1,0 +1,166 @@
+formula,common_name,family,chalcogen,crystal_structure,optical_bg_eV,bg_type,measurement_method,reference,n_elements,n_cation_types,n_chalcogen_types,chalcogen_fraction,total_atoms_per_fu,avg_electronegativity,avg_atomic_mass,avg_ionic_radius_pm,cation_avg_EN,chalcogen_avg_EN,delta_EN_chalc_cat
+ZnS,Çinko sülfür (zincblende),II-VI Binary,S,Zincblende,3.68,Direct,Optical absorption,Madelung 2004,2,1,1,0.5,2,2.115,48.72,129.0,1.65,2.58,0.93
+ZnS,Çinko sülfür (wurtzite),II-VI Binary,S,Wurtzite,3.91,Direct,Optical absorption,Madelung 2004,2,1,1,0.5,2,2.115,48.72,129.0,1.65,2.58,0.93
+CdS,Kadmiyum sülfür (wurtzite),II-VI Binary,S,Wurtzite,2.42,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,2.135,72.235,139.5,1.69,2.58,0.89
+CdS,Kadmiyum sülfür (zincblende),II-VI Binary,S,Zincblende,2.5,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,2.135,72.235,139.5,1.69,2.58,0.89
+PbS,Kurşun sülfür,IV-VI Binary,S,Rock Salt,0.41,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,2.455,119.63,151.5,2.33,2.58,0.25
+SnS,Kalay sülfür (direct),IV-VI Binary,S,Orthorhombic,1.07,Direct,Tauc plot,Reddy et al. 2011,2,1,1,0.5,2,2.27,75.385,148.0,1.96,2.58,0.62
+SnS,Kalay sülfür (indirect),IV-VI Binary,S,Orthorhombic,1.01,Indirect,Tauc plot,Reddy et al. 2011,2,1,1,0.5,2,2.27,75.385,148.0,1.96,2.58,0.62
+SnS2,Kalay disülfür,IV-VI Binary,S,Hexagonal CdI2,2.18,Indirect,Tauc plot,Huang et al. 2013,2,1,1,0.6667,3,2.3733,60.9433,160.0,1.96,2.58,0.62
+In2S3,İndiyum sülfür (beta),III-VI Binary,S,Defect Spinel,2.03,Indirect,Tauc plot,Kambas et al. 2001,2,1,1,0.6,5,2.26,65.164,142.4,1.78,2.58,0.8
+In2S3,İndiyum sülfür (alpha),III-VI Binary,S,Trigonal,1.9,Indirect,Tauc plot,Kambas et al. 2001,2,1,1,0.6,5,2.26,65.164,142.4,1.78,2.58,0.8
+Bi2S3,Bizmut sülfür,V-VI Binary,S,Orthorhombic,1.3,Direct,Tauc plot,Barpuzary et al. 2011,2,1,1,0.6,5,2.356,102.828,151.6,2.02,2.58,0.56
+Cu2S,Bakır sülfür (chalcocite),I-VI Binary,S,Monoclinic,1.2,Direct,Optical absorption,Lukashev et al. 2007,2,1,1,0.3333,3,2.1267,53.0533,110.0,1.9,2.58,0.68
+CuS,Kovellite,I-VI Binary,S,Hexagonal,2.5,Direct,Tauc plot,Liang & Zhen 2009,2,1,1,0.5,2,2.24,47.805,128.5,1.9,2.58,0.68
+MnS,Mangan sülfür,II-VI Binary,S,Rock Salt,3.0,Direct,Optical absorption,Cheng et al. 2015,2,1,1,0.5,2,2.065,43.5,133.5,1.55,2.58,1.03
+FeS,Demir sülfür (troilite),Transition Metal,S,Hexagonal,0.95,Indirect,Optical absorption,Birkholz et al. 1991,2,1,1,0.5,2,2.205,43.955,122.5,1.83,2.58,0.75
+FeS2,Pirit,Transition Metal,S,Cubic Pa3,0.95,Direct,Tauc plot,Ennaoui et al. 1993,2,1,1,0.6667,3,2.33,39.99,143.0,1.83,2.58,0.75
+CoS2,Kobalt disülfür,Transition Metal,S,Pyrite,0.5,Direct,Optical absorption,Besnus et al. 1976,2,1,1,0.6667,3,2.3467,41.0167,144.3333,1.88,2.58,0.7
+NiS2,Nikel disülfür,Transition Metal,S,Pyrite,0.3,Direct,Optical absorption,Fuglane et al. 1988,2,1,1,0.6667,3,2.3567,40.9367,145.6667,1.91,2.58,0.67
+Ga2S3,Galyum sülfür,III-VI Binary,S,Monoclinic,2.53,Direct,Optical absorption,Goodyear & Steigmann 1963,2,1,1,0.6,5,2.272,47.124,135.2,1.81,2.58,0.77
+As2S3,Arsenik sülfür (orpiment),V-VI Binary,S,Monoclinic,2.7,Direct,Optical absorption,Zallen et al. 1971,2,1,1,0.6,5,2.42,49.204,133.6,2.18,2.58,0.4
+Sb2S3,Antimon sülfür (stibnite),V-VI Binary,S,Orthorhombic,1.72,Direct,Tauc plot,Nair et al. 2009,2,1,1,0.6,5,2.368,67.94,140.8,2.05,2.58,0.53
+MoS2,Molibden disülfür (bulk),TMD,S,2H-MoS2,1.23,Indirect,Optical absorption,Mak et al. 2010,2,1,1,0.6667,3,2.44,53.36,144.3333,2.16,2.58,0.42
+MoS2,Molibden disülfür (monolayer),TMD,S,1L-MoS2,1.8,Direct,PL spectroscopy,Mak et al. 2010,2,1,1,0.6667,3,2.44,53.36,144.3333,2.16,2.58,0.42
+WS2,Tungsten disülfür (bulk),TMD,S,2H-WS2,1.3,Indirect,Optical absorption,Zhao et al. 2013,2,1,1,0.6667,3,2.5067,82.6533,143.3333,2.36,2.58,0.22
+WS2,Tungsten disülfür (monolayer),TMD,S,1L-WS2,1.98,Direct,PL spectroscopy,Zhao et al. 2013,2,1,1,0.6667,3,2.5067,82.6533,143.3333,2.36,2.58,0.22
+ReS2,Reniyum disülfür,TMD,S,Triclinic,1.35,Direct,Optical absorption,Tongay et al. 2014,2,1,1,0.6667,3,2.3533,83.4433,143.6667,1.9,2.58,0.68
+TiS2,Titanyum disülfür,TMD,S,1T-TiS2,0.23,Indirect,Optical absorption,Greenaway & Nitsche 1965,2,1,1,0.6667,3,2.2333,37.33,143.0,1.54,2.58,1.04
+HfS2,Hafniyum disülfür,TMD,S,1T-HfS2,1.96,Indirect,Optical absorption,Greenaway & Nitsche 1965,2,1,1,0.6667,3,2.1533,80.87,146.3333,1.3,2.58,1.28
+ZrS2,Zirkonyum disülfür,TMD,S,1T-ZrS2,1.68,Indirect,Optical absorption,Shepherd & Williams 1983,2,1,1,0.6667,3,2.1633,51.78,146.6667,1.33,2.58,1.25
+GaS,Galyum monosülfür,III-VI Binary,S,Hexagonal,2.59,Direct,Optical absorption,Schlüter et al. 1976,2,1,1,0.5,2,2.195,50.89,123.0,1.81,2.58,0.77
+InS,İndiyum monosülfür,III-VI Binary,S,Orthorhombic,2.58,Direct,Optical absorption,Sánchez-Royo et al. 2002,2,1,1,0.5,2,2.18,73.44,132.0,1.78,2.58,0.8
+GeS,Germanyum sülfür,IV-VI Binary,S,Orthorhombic,1.65,Direct,Optical absorption,Antunez et al. 2011,2,1,1,0.5,2,2.295,52.345,128.5,2.01,2.58,0.57
+GeS2,Germanyum disülfür,IV-VI Binary,S,Monoclinic,3.3,Direct,Optical absorption,Lübbers & Homborg 1996,2,1,1,0.6667,3,2.39,45.5833,147.0,2.01,2.58,0.57
+Tl2S,Talyum sülfür,I-VI Binary,S,Tetragonal,0.9,Direct,Optical absorption,Hanias et al. 1992,2,1,1,0.3333,3,1.94,146.94,161.3333,1.62,2.58,0.96
+HgS,Cıva sülfür (cinnabar),II-VI Binary,S,Trigonal,2.15,Direct,Optical absorption,Madelung 2004,2,1,1,0.5,2,2.29,116.325,143.0,2.0,2.58,0.58
+PdS2,Paladyum disülfür,TMD,S,Orthorhombic,1.6,Indirect,Optical absorption,Bayliss et al. 1990,2,1,1,0.6667,3,2.4533,56.8467,151.3333,2.2,2.58,0.38
+PtS2,Platin disülfür,TMD,S,1T-PtS2,1.73,Indirect,Optical absorption,Wang et al. 2017,2,1,1,0.6667,3,2.48,86.4,148.3333,2.28,2.58,0.3
+GeSe,Germanyum selenür,IV-VI Binary,Se,Orthorhombic,1.1,Direct,Tauc plot,Shi & Kioupakis 2015,2,1,1,0.5,2,2.28,75.8,135.5,2.01,2.55,0.54
+CrS2,Krom disülfür (optical),TMD,S,Trigonal,0.6,Indirect,Optical absorption,Hashmi & Hong 2014,2,1,1,0.6667,3,2.2733,38.7067,143.3333,1.66,2.58,0.92
+ZnSe,Çinko selenür,II-VI Binary,Se,Zincblende,2.7,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,2.1,72.175,136.0,1.65,2.55,0.9
+CdSe,Kadmiyum selenür (wurtzite),II-VI Binary,Se,Wurtzite,1.74,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,2.12,95.69,146.5,1.69,2.55,0.86
+CdSe,Kadmiyum selenür (zincblende),II-VI Binary,Se,Zincblende,1.73,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,2.12,95.69,146.5,1.69,2.55,0.86
+PbSe,Kurşun selenür,IV-VI Binary,Se,Rock Salt,0.27,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,2.44,143.085,158.5,2.33,2.55,0.22
+SnSe,Kalay selenür (bulk),IV-VI Binary,Se,Orthorhombic,0.9,Indirect,Tauc plot,Zhao et al. 2014,2,1,1,0.5,2,2.255,98.84,155.0,1.96,2.55,0.59
+SnSe,Kalay selenür (monolayer),IV-VI Binary,Se,Orthorhombic,0.83,Direct,Tauc plot,Li et al. 2018,2,1,1,0.5,2,2.255,98.84,155.0,1.96,2.55,0.59
+SnSe2,Kalay diselenür,IV-VI Binary,Se,Hexagonal CdI2,0.97,Indirect,Tauc plot,Domingo et al. 1966,2,1,1,0.6667,3,2.3533,92.2167,169.3333,1.96,2.55,0.59
+In2Se3,İndiyum selenür (alpha),III-VI Binary,Se,Hexagonal,1.35,Direct,Optical absorption,Popovic et al. 1977,2,1,1,0.6,5,2.242,93.31,150.8,1.78,2.55,0.77
+In2Se3,İndiyum selenür (beta),III-VI Binary,Se,Hexagonal,1.45,Direct,Optical absorption,Popovic et al. 1977,2,1,1,0.6,5,2.242,93.31,150.8,1.78,2.55,0.77
+In2Se3,İndiyum selenür (2D monolayer),III-VI Binary,Se,alpha-In2Se3 1L,2.8,Direct,PL spectroscopy,Lin et al. 2019,2,1,1,0.6,5,2.242,93.31,150.8,1.78,2.55,0.77
+Bi2Se3,Bizmut selenür,V-VI Binary,Se,Rhombohedral,0.35,Indirect,Optical absorption,Kim et al. 2012,2,1,1,0.6,5,2.338,130.974,160.0,2.02,2.55,0.53
+Cu2Se,Bakır selenür,I-VI Binary,Se,Cubic,1.4,Direct,Optical absorption,Hlaing Oo et al. 2011,2,1,1,0.3333,3,2.1167,68.69,114.6667,1.9,2.55,0.65
+GaSe,Galyum selenür,III-VI Binary,Se,Hexagonal,2.02,Direct,Optical absorption,Rybkovskiy et al. 2011,2,1,1,0.5,2,2.18,74.345,130.0,1.81,2.55,0.74
+GeSe2,Germanyum diselenür,IV-VI Binary,Se,Monoclinic,2.4,Direct,Optical absorption,Frumar et al. 1994,2,1,1,0.6667,3,2.37,76.8567,156.3333,2.01,2.55,0.54
+Sb2Se3,Antimon selenür,V-VI Binary,Se,Orthorhombic,1.17,Direct,Tauc plot,Luo et al. 2018,2,1,1,0.6,5,2.35,96.086,149.2,2.05,2.55,0.5
+MoSe2,Molibden diselenür (bulk),TMD,Se,2H-MoSe2,1.09,Indirect,Optical absorption,Tongay et al. 2012,2,1,1,0.6667,3,2.42,84.6333,153.6667,2.16,2.55,0.39
+MoSe2,Molibden diselenür (monolayer),TMD,Se,1L-MoSe2,1.66,Direct,PL spectroscopy,Tongay et al. 2012,2,1,1,0.6667,3,2.42,84.6333,153.6667,2.16,2.55,0.39
+WSe2,Tungsten diselenür (bulk),TMD,Se,2H-WSe2,1.2,Indirect,Optical absorption,Zhao et al. 2013,2,1,1,0.6667,3,2.4867,113.9267,152.6667,2.36,2.55,0.19
+WSe2,Tungsten diselenür (monolayer),TMD,Se,1L-WSe2,1.65,Direct,PL spectroscopy,Zhao et al. 2013,2,1,1,0.6667,3,2.4867,113.9267,152.6667,2.36,2.55,0.19
+ReSe2,Reniyum diselenür,TMD,Se,Triclinic,1.25,Direct,Optical absorption,Tongay et al. 2014,2,1,1,0.6667,3,2.3333,114.7167,153.0,1.9,2.55,0.65
+TiSe2,Titanyum diselenür,TMD,Se,1T-TiSe2,0.2,Semimetal,Optical absorption,Greenaway & Nitsche 1965,2,1,1,0.6667,3,2.2133,68.6033,152.3333,1.54,2.55,1.01
+HfSe2,Hafniyum diselenür,TMD,Se,1T-HfSe2,1.13,Indirect,Optical absorption,Greenaway & Nitsche 1965,2,1,1,0.6667,3,2.1333,112.1433,155.6667,1.3,2.55,1.25
+ZrSe2,Zirkonyum diselenür,TMD,Se,1T-ZrSe2,1.2,Indirect,Optical absorption,Shepherd & Williams 1983,2,1,1,0.6667,3,2.1433,83.0533,156.0,1.33,2.55,1.22
+MnSe,Mangan selenür,II-VI Binary,Se,Rock Salt,2.0,Direct,Optical absorption,Diouri et al. 1985,2,1,1,0.5,2,2.05,66.955,140.5,1.55,2.55,1.0
+InSe,İndiyum selenür (bulk),III-VI Binary,Se,Hexagonal,1.26,Direct,Optical absorption,Mudd et al. 2013,2,1,1,0.5,2,2.165,96.895,139.0,1.78,2.55,0.77
+GeTe,Germanyum tellürür,IV-VI Binary,Te,Rhombohedral,0.62,Direct,Optical absorption,Suski et al. 1990,2,1,1,0.5,2,2.055,100.115,147.0,2.01,2.1,0.09
+Tl2Se,Talyum selenür,I-VI Binary,Se,Tetragonal,0.73,Direct,Optical absorption,Hanias et al. 1992,2,1,1,0.3333,3,1.93,162.5767,166.0,1.62,2.55,0.93
+PdSe2,Paladyum diselenür,TMD,Se,Orthorhombic,0.03,Indirect,Optical absorption,Bayard & Sienko 1976,2,1,1,0.6667,3,2.4333,88.12,160.6667,2.2,2.55,0.35
+PtSe2,Platin diselenür (bulk),TMD,Se,1T-PtSe2,0.21,Indirect,Optical absorption,Wang et al. 2017,2,1,1,0.6667,3,2.46,117.6733,157.6667,2.28,2.55,0.27
+PtSe2,Platin diselenür (monolayer),TMD,Se,1T-PtSe2 1L,1.2,Direct,STS,Wang et al. 2017,2,1,1,0.6667,3,2.46,117.6733,157.6667,2.28,2.55,0.27
+CrSe2,Krom diselenür (optical),TMD,Se,Trigonal,0.15,Indirect,Optical absorption,Hashmi & Hong 2014,2,1,1,0.6667,3,2.2533,69.98,152.6667,1.66,2.55,0.89
+ZnTe,Çinko tellürür,II-VI Binary,Te,Zincblende,2.26,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,1.875,96.49,147.5,1.65,2.1,0.45
+CdTe,Kadmiyum tellürür,II-VI Binary,Te,Zincblende,1.49,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,1.895,120.005,158.0,1.69,2.1,0.41
+PbTe,Kurşun tellürür,IV-VI Binary,Te,Rock Salt,0.32,Direct,Optical absorption,Adachi 2005,2,1,1,0.5,2,2.215,167.4,170.0,2.33,2.1,-0.23
+Bi2Te3,Bizmut tellürür,V-VI Binary,Te,Rhombohedral,0.15,Direct,Optical absorption,Goldsmid 2014,2,1,1,0.6,5,2.068,160.152,173.8,2.02,2.1,0.08
+Sb2Te3,Antimon tellürür,V-VI Binary,Te,Rhombohedral,0.28,Direct,Optical absorption,Goldsmid 2014,2,1,1,0.6,5,2.08,125.264,163.0,2.05,2.1,0.05
+SnTe,Kalay tellürür,IV-VI Binary,Te,Rock Salt,0.19,Direct,Optical absorption,Dimmock et al. 1966,2,1,1,0.5,2,2.03,123.155,166.5,1.96,2.1,0.14
+In2Te3,İndiyum tellürür,III-VI Binary,Te,Cubic,1.0,Direct,Optical absorption,Damon et al. 1967,2,1,1,0.6,5,1.972,122.488,164.6,1.78,2.1,0.32
+Cu2Te,Bakır tellürür,I-VI Binary,Te,Hexagonal,1.04,Direct,Optical absorption,El-Nahhas et al. 2000,2,1,1,0.3333,3,1.9667,84.9,122.3333,1.9,2.1,0.2
+MoTe2,Molibden ditellürür (2H),TMD,Te,2H-MoTe2,1.0,Indirect,Optical absorption,Lezama et al. 2015,2,1,1,0.6667,3,2.12,117.0533,169.0,2.16,2.1,-0.06
+MoTe2,Molibden ditellürür (monolayer),TMD,Te,1L-MoTe2,1.1,Direct,PL spectroscopy,Lezama et al. 2015,2,1,1,0.6667,3,2.12,117.0533,169.0,2.16,2.1,-0.06
+GaTe,Galyum tellürür,III-VI Binary,Te,Monoclinic,1.73,Direct,Optical absorption,Zubiaga et al. 2007,2,1,1,0.5,2,1.955,98.66,141.5,1.81,2.1,0.29
+In4Se3,İndiyum selenür (compound),III-VI Binary,Se,Orthorhombic,0.63,Indirect,Optical absorption,Makinistian et al. 1996,2,1,1,0.4286,7,2.11,99.4557,130.5714,1.78,2.55,0.77
+CuInS2,Bakır indiyum disülfür (CIS),I-III-VI2 Chalcopyrite,S,Tetragonal chalcopyrite,1.53,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,2.21,60.6225,130.25,1.84,2.58,0.74
+CuInSe2,Bakır indiyum diselenür (CISe),I-III-VI2 Chalcopyrite,Se,Tetragonal chalcopyrite,1.02,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,2.195,84.0775,137.25,1.84,2.55,0.71
+CuGaS2,Bakır galyum disülfür,I-III-VI2 Chalcopyrite,S,Tetragonal chalcopyrite,2.43,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,2.2175,49.3475,125.75,1.855,2.58,0.725
+CuGaSe2,Bakır galyum diselenür,I-III-VI2 Chalcopyrite,Se,Tetragonal chalcopyrite,1.68,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,2.2025,72.8025,132.75,1.855,2.55,0.695
+CuAlS2,Bakır alüminyum disülfür,I-III-VI2 Chalcopyrite,S,Tetragonal chalcopyrite,3.49,Direct,Optical absorption,Tell et al. 1974,3,2,1,0.5,4,2.1675,38.6625,123.5,1.755,2.58,0.825
+CuAlSe2,Bakır alüminyum diselenür,I-III-VI2 Chalcopyrite,Se,Tetragonal chalcopyrite,2.67,Direct,Optical absorption,Tell et al. 1974,3,2,1,0.5,4,2.1525,62.1175,130.5,1.755,2.55,0.795
+CuAlTe2,Bakır alüminyum ditellürür,I-III-VI2 Chalcopyrite,Te,Tetragonal chalcopyrite,2.06,Direct,Optical absorption,Tell et al. 1974,3,2,1,0.5,4,1.9275,86.4325,142.0,1.755,2.1,0.345
+CuInTe2,Bakır indiyum ditellürür,I-III-VI2 Chalcopyrite,Te,Tetragonal chalcopyrite,0.96,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,1.97,108.3925,148.75,1.84,2.1,0.26
+CuGaTe2,Bakır galyum ditellürür,I-III-VI2 Chalcopyrite,Te,Tetragonal chalcopyrite,1.23,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,1.9775,97.1175,144.25,1.855,2.1,0.245
+AgInS2,Gümüş indiyum disülfür,I-III-VI2 Chalcopyrite,S,Orthorhombic,1.87,Direct,Optical absorption,Scheer et al. 1993,3,2,1,0.5,4,2.2175,71.7025,140.75,1.855,2.58,0.725
+AgGaS2,Gümüş galyum disülfür,I-III-VI2 Chalcopyrite,S,Tetragonal chalcopyrite,2.68,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,2.225,60.4275,136.25,1.87,2.58,0.71
+AgGaSe2,Gümüş galyum diselenür,I-III-VI2 Chalcopyrite,Se,Tetragonal chalcopyrite,1.83,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,2.21,83.8825,143.25,1.87,2.55,0.68
+AgInSe2,Gümüş indiyum diselenür,I-III-VI2 Chalcopyrite,Se,Tetragonal chalcopyrite,1.24,Direct,Optical absorption,Nomura et al. 2000,3,2,1,0.5,4,2.2025,95.1575,147.75,1.855,2.55,0.695
+AgAlS2,Gümüş alüminyum disülfür,I-III-VI2 Chalcopyrite,S,Tetragonal chalcopyrite,3.13,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,2.175,49.7425,134.0,1.77,2.58,0.81
+AgGaTe2,Gümüş galyum ditellürür,I-III-VI2 Chalcopyrite,Te,Tetragonal chalcopyrite,1.32,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,1.985,108.1975,154.75,1.87,2.1,0.23
+AgInTe2,Gümüş indiyum ditellürür,I-III-VI2 Chalcopyrite,Te,Tetragonal chalcopyrite,1.04,Direct,Optical absorption,Shay & Wernick 1975,3,2,1,0.5,4,1.9775,119.4725,159.25,1.855,2.1,0.245
+CuFeS2,Kalkopirit,I-III-VI2 Chalcopyrite,S,Tetragonal chalcopyrite,0.6,Direct,Optical absorption,Morales et al. 2005,3,2,1,0.5,4,2.2225,45.88,125.5,1.865,2.58,0.715
+CuInGaSe2,CIGS x=0.3,I-III-VI2 Chalcopyrite,Se,Tetragonal chalcopyrite,1.15,Direct,Tauc plot,Nadenau et al. 1997,4,3,1,0.4,5,2.118,81.206,122.2,1.83,2.55,0.72
+CuInGaSe2,CIGS x=0.5,I-III-VI2 Chalcopyrite,Se,Tetragonal chalcopyrite,1.3,Direct,Tauc plot,Nadenau et al. 1997,4,3,1,0.4,5,2.118,81.206,122.2,1.83,2.55,0.72
+CuTlS2,Bakır talyum disülfür,I-III-VI2 Chalcopyrite,S,Tetragonal chalcopyrite,1.1,Direct,Optical absorption,Folberth & Pfister 1954,3,2,1,0.5,4,2.17,83.0125,147.75,1.76,2.58,0.82
+Cu3VS4,Bakır vanadyum tetrasülfür,Sulvanite,S,Cubic,1.35,Direct,Tauc plot,Skoug et al. 2011,3,2,1,0.5,8,2.2062,46.2287,126.125,1.8325,2.58,0.7475
+Cu3NbS4,Bakır niyobyum tetrasülfür,Sulvanite,S,Cubic,1.56,Direct,Tauc plot,Aldakov et al. 2013,3,2,1,0.5,8,2.2025,51.475,127.375,1.825,2.58,0.755
+Cu3TaS4,Bakır tantal tetrasülfür,Sulvanite,S,Cubic,2.08,Direct,Tauc plot,Aldakov et al. 2013,3,2,1,0.5,8,2.19,62.48,127.375,1.8,2.58,0.78
+Cu3VSe4,Bakır vanadyum tetraselenür,Sulvanite,Se,Cubic,1.06,Direct,Tauc plot,Skoug et al. 2011,3,2,1,0.5,8,2.1912,69.6838,133.125,1.8325,2.55,0.7175
+Cu3NbSe4,Bakır niyobyum tetraselenür,Sulvanite,Se,Cubic,1.1,Direct,Tauc plot,Aldakov et al. 2013,3,2,1,0.5,8,2.1875,74.93,134.375,1.825,2.55,0.725
+Cu3TaSe4,Bakır tantal tetraselenür,Sulvanite,Se,Cubic,1.57,Direct,Tauc plot,Aldakov et al. 2013,3,2,1,0.5,8,2.175,85.935,134.375,1.8,2.55,0.75
+Cu2ZnSnS4,CZTS kesterite,I2-II-IV-VI4 Kesterite,S,Tetragonal kesterite,1.5,Direct,Tauc plot,Katagiri et al. 1997,4,3,1,0.5,8,2.2163,54.9288,133.5,1.8525,2.58,0.7275
+Cu2ZnSnSe4,CZTSe kesterite,I2-II-IV-VI4 Kesterite,Se,Tetragonal kesterite,1.0,Direct,Tauc plot,Katagiri et al. 2008,4,3,1,0.5,8,2.2012,78.3837,140.5,1.8525,2.55,0.6975
+Cu2ZnGeS4,CZGS kesterite,I2-II-IV-VI4 Kesterite,S,Tetragonal kesterite,2.01,Direct,Tauc plot,Parasyuk et al. 2003,4,3,1,0.5,8,2.2225,49.1688,128.625,1.865,2.58,0.715
+Cu2ZnGeSe4,CZGSe kesterite,I2-II-IV-VI4 Kesterite,Se,Tetragonal kesterite,1.63,Direct,Tauc plot,Zeier et al. 2012,4,3,1,0.5,8,2.2075,72.6238,135.625,1.865,2.55,0.685
+Cu2CdSnS4,CCTS,I2-II-IV-VI4 Kesterite,S,Tetragonal,1.64,Direct,Tauc plot,Shi et al. 2011,4,3,1,0.5,8,2.2212,60.8075,136.125,1.8625,2.58,0.7175
+Cu2FeSnS4,Stannite,I2-II-IV-VI4 Stannite,S,Tetragonal stannite,1.35,Direct,Tauc plot,Hönes et al. 2009,4,3,1,0.5,8,2.2388,53.7375,131.875,1.8975,2.58,0.6825
+Ag2ZnSnS4,Ag-kesterite,I2-II-IV-VI4 Kesterite,S,Orthorhombic,1.75,Direct,Tauc plot,Heinrich et al. 2014,4,3,1,0.5,8,2.2237,66.0088,144.0,1.8675,2.58,0.7125
+Cu2BaSnS4,Bakır baryum kalay sülfür,I2-II-IV-VI4 Kesterite,S,Orthorhombic,2.05,Direct,Tauc plot,Baranets et al. 2005,4,3,1,0.5,8,2.1212,63.9225,141.125,1.6625,2.58,0.9175
+Cu2MnSnS4,Bakır mangan kalay sülfür,I2-II-IV-VI4 Kesterite,S,Tetragonal,1.49,Direct,Tauc plot,Shi et al. 2012,4,3,1,0.5,8,2.2037,53.6238,134.625,1.8275,2.58,0.7525
+Cu2CoSnS4,Bakır kobalt kalay sülfür,I2-II-IV-VI4 Kesterite,S,Cubic,1.28,Direct,Tauc plot,Shi et al. 2012,4,3,1,0.5,8,2.245,54.1225,132.375,1.91,2.58,0.67
+Cu2NiSnS4,Bakır nikel kalay sülfür,I2-II-IV-VI4 Kesterite,S,Cubic,1.04,Direct,Tauc plot,Shi et al. 2012,4,3,1,0.5,8,2.2487,54.0925,132.875,1.9175,2.58,0.6625
+Cu2ZnSiS4,Bakır çinko silikon sülfür,I2-II-IV-VI4 Kesterite,S,Wurtzite-like,3.23,Direct,Tauc plot,Levcenco et al. 2013,4,3,1,0.5,8,2.2088,43.6013,124.5,1.8375,2.58,0.7425
+Cu2ZnSiSe4,Bakır çinko silikon selenür,I2-II-IV-VI4 Kesterite,Se,Wurtzite-like,2.5,Direct,Tauc plot,Levcenco et al. 2013,4,3,1,0.5,8,2.1937,67.0562,131.5,1.8375,2.55,0.7125
+Cu2ZnSnS4Se4,CZTSSe karışık,I2-II-IV-VI4 Kesterite,S/Se,Tetragonal kesterite,1.25,Direct,Tauc plot,Bag et al. 2012,5,3,2,0.6667,12,2.3275,62.9425,155.0,1.8525,2.565,0.7125
+Cu8GeS6,Bakır germanyum sülfür (argyrodite),Argyrodite,S,Cubic,1.58,Direct,Optical absorption,Barrón-Palos et al. 2002,3,2,1,0.4,15,2.1793,51.5593,117.4,1.9122,2.58,0.6678
+Cu8GeSe6,Bakır germanyum selenür,Argyrodite,Se,Cubic,1.2,Direct,Optical absorption,Barrón-Palos et al. 2002,3,2,1,0.4,15,2.1673,70.3233,123.0,1.9122,2.55,0.6378
+Cu8SnS6,Bakır kalay sülfür (argyrodite),Argyrodite,S,Cubic,1.28,Direct,Optical absorption,Gaudin et al. 2000,3,2,1,0.4,15,2.176,54.6313,120.0,1.9067,2.58,0.6733
+Ag8GeS6,Gümüş germanyum sülfür,Argyrodite,S,Orthorhombic,1.76,Direct,Optical absorption,Hull et al. 2002,3,2,1,0.4,15,2.1953,75.1967,139.8,1.9389,2.58,0.6411
+Ag8SnS6,Gümüş kalay sülfür,Argyrodite,S,Orthorhombic,1.78,Direct,Optical absorption,Gaudin et al. 2000,3,2,1,0.4,15,2.192,78.2687,142.4,1.9333,2.58,0.6467
+CdIn2S4,Kadmiyum indiyum sülfür,Spinel Sulfide,S,Spinel,2.21,Direct,Optical absorption,Kambas et al. 2001,3,2,1,0.5714,7,2.2243,67.1843,141.5714,1.75,2.58,0.83
+ZnIn2S4,Çinko indiyum sülfür,Spinel Sulfide,S,Spinel,2.46,Direct,Optical absorption,Kambas et al. 2001,3,2,1,0.5714,7,2.2186,60.4657,138.5714,1.7367,2.58,0.8433
+MnIn2S4,Mangan indiyum sülfür,Spinel Sulfide,S,Spinel,1.8,Direct,Optical absorption,Kambas et al. 2001,3,2,1,0.5714,7,2.2043,58.9743,139.8571,1.7033,2.58,0.8767
+CdIn2Se4,Kadmiyum indiyum selenür,Spinel Selenide,Se,Spinel,1.55,Direct,Optical absorption,Nomura et al. 2000,3,2,1,0.5714,7,2.2071,93.99,149.5714,1.75,2.55,0.8
+ZnIn2Se4,Çinko indiyum selenür,Spinel Selenide,Se,Spinel,1.89,Direct,Optical absorption,Nomura et al. 2000,3,2,1,0.5714,7,2.2014,87.2714,146.5714,1.7367,2.55,0.8133
+CuIn5S8,Bakır indiyum pentasülfür,Complex Sulfide,S,Spinel,1.4,Direct,Optical absorption,Nomura et al. 2000,3,2,1,0.5714,14,2.2457,63.8664,138.9286,1.8,2.58,0.78
+CuIn5Se8,Bakır indiyum pentaselenür,Complex Selenide,Se,Spinel,1.1,Direct,Optical absorption,Nomura et al. 2000,3,2,1,0.5714,14,2.2286,90.6721,146.9286,1.8,2.55,0.75
+BaZrS3,Baryum zirkonyum sülfür,Chalcogenide Perovskite,S,Perovskite,1.83,Direct,Tauc plot,Huo et al. 2017,3,2,1,0.6,5,1.992,64.946,151.8,1.11,2.58,1.47
+BaTiS3,Baryum titanyum sülfür,Chalcogenide Perovskite,S,Hexagonal,0.6,Direct,Optical absorption,Barrón-Palos et al. 2002,3,2,1,0.6,5,2.034,56.276,149.6,1.215,2.58,1.365
+SrZrS3,Stronsiyum zirkonyum sülfür,Chalcogenide Perovskite,S,Perovskite,2.18,Direct,Tauc plot,Lelieveld & IJdo 1980,3,2,1,0.6,5,2.004,55.004,148.4,1.14,2.58,1.44
+Cu3BiS3,Wittichenite,I-V-VI Ternary,S,Orthorhombic,1.4,Direct,Tauc plot,Colombara et al. 2012,3,2,1,0.4286,7,2.2086,70.83,124.8571,1.93,2.58,0.65
+Cu3SbS3,Skinnerite,I-V-VI Ternary,S,Monoclinic,1.84,Direct,Tauc plot,Suekuni et al. 2012,3,2,1,0.4286,7,2.2129,58.37,121.0,1.9375,2.58,0.6425
+Cu3SbS4,Famatinite,I-V-VI Ternary,S,Tetragonal,0.56,Direct,Tauc plot,Suekuni et al. 2012,3,2,1,0.5,8,2.2588,55.0812,128.875,1.9375,2.58,0.6425
+Cu3SbSe4,Famatinite (Se),I-V-VI Ternary,Se,Tetragonal,0.3,Direct,Tauc plot,Luo et al. 2011,3,2,1,0.5,8,2.2437,78.5362,135.875,1.9375,2.55,0.6125
+Cu12Sb4S13,Tetrahedrite,Complex Sulfide,S,Cubic I-43m,1.7,Direct,Optical absorption,Suekuni et al. 2012,3,2,1,0.4483,29,2.2255,57.4628,123.1724,1.9375,2.58,0.6425
+Cu12Sb4Se13,Tetrahedrite (Se),Complex Selenide,Se,Cubic,1.35,Direct,Optical absorption,Suekuni et al. 2012,3,2,1,0.4483,29,2.2121,78.4914,129.4483,1.9375,2.55,0.6125
+Cu12As4S13,Tennantite,Complex Sulfide,S,Cubic,1.85,Direct,Optical absorption,Suekuni et al. 2012,3,2,1,0.4483,29,2.2434,51.0021,120.6897,1.97,2.58,0.61
+CuSbS2,Chalcostibite,I-V-VI Ternary,S,Orthorhombic,1.5,Direct,Tauc plot,Ramasamy et al. 2013,3,2,1,0.5,4,2.2775,62.3575,129.25,1.975,2.58,0.605
+CuBiS2,Emplektite,I-V-VI Ternary,S,Orthorhombic,1.47,Direct,Tauc plot,Dufton et al. 2012,3,2,1,0.5,4,2.27,84.1625,136.0,1.96,2.58,0.62
+CuSbSe2,Bakır antimon selenür,I-V-VI Ternary,Se,Orthorhombic,1.2,Direct,Tauc plot,Rodriguez-Lazcano et al. 2001,3,2,1,0.5,4,2.2625,85.8125,136.25,1.975,2.55,0.575
+AgSbS2,Miargyrite,I-V-VI Ternary,S,Monoclinic,1.83,Direct,Optical absorption,Barrón-Palos et al. 2002,3,2,1,0.5,4,2.285,73.4375,139.75,1.99,2.58,0.59
+AgBiS2,Matildite,I-V-VI Ternary,S,Rock Salt disordered,0.96,Direct,Tauc plot,Vidal et al. 2018,3,2,1,0.5,4,2.2775,95.2425,146.5,1.975,2.58,0.605
+AgBiSe2,Gümüş bizmut selenür,I-V-VI Ternary,Se,Rhombohedral,0.65,Direct,Tauc plot,Vidal et al. 2018,3,2,1,0.5,4,2.2625,118.6975,153.5,1.975,2.55,0.575
+Cu2GeS3,Bakır germanyum sülfür,I2-IV-VI3 Ternary,S,Monoclinic,1.4,Direct,Tauc plot,Bernechea et al. 2014,3,2,1,0.5,6,2.2583,49.3183,128.5,1.9367,2.58,0.6433
+Cu2SnS3,Bakır kalay sülfür,I2-IV-VI3 Ternary,S,Monoclinic,0.93,Direct,Tauc plot,Barrón-Palos et al. 2002,3,2,1,0.5,6,2.25,56.9983,135.0,1.92,2.58,0.66
+Cu2GeSe3,Bakır germanyum selenür,I2-IV-VI3 Ternary,Se,Orthorhombic,0.78,Direct,Tauc plot,Bernechea et al. 2014,3,2,1,0.5,6,2.2433,72.7733,135.5,1.9367,2.55,0.6133
+Cu2SnSe3,Bakır kalay selenür,I2-IV-VI3 Ternary,Se,Cubic,0.84,Direct,Tauc plot,Shi et al. 2011,3,2,1,0.5,6,2.235,80.4533,142.0,1.92,2.55,0.63
+TlInS2,Talyum indiyum sülfür,I-III-VI2 Ternary,S,Tetragonal,2.26,Direct,Optical absorption,Gasanly et al. 2003,3,2,1,0.5,4,2.14,95.83,149.5,1.7,2.58,0.88
+TlInSe2,Talyum indiyum selenür,I-III-VI2 Ternary,Se,Tetragonal,1.83,Direct,Optical absorption,Gasanly et al. 2003,3,2,1,0.5,4,2.125,119.285,156.5,1.7,2.55,0.85
+TlGaSe2,Talyum galyum selenür,I-III-VI2 Ternary,Se,Monoclinic,2.27,Direct,Optical absorption,Gasanly et al. 2003,3,2,1,0.5,4,2.1325,108.01,152.0,1.715,2.55,0.835
+TlGaS2,Talyum galyum sülfür,I-III-VI2 Ternary,S,Monoclinic,3.05,Direct,Optical absorption,Gasanly et al. 2003,3,2,1,0.5,4,2.1475,84.555,145.0,1.715,2.58,0.865
+Pb2SnS3,Kurşun kalay sülfür,IV-VI Ternary,S,Monoclinic,1.5,Direct,Tauc plot,Tomic et al. 1997,3,2,1,0.5,6,2.3933,104.8817,150.3333,2.2067,2.58,0.3733
+BiCuSeO,Bizmut bakır seleno oksit,Mixed-anion,Se,Tetragonal ZrCuSiAs,0.8,Direct,Tauc plot,Zhao et al. 2010,4,2,1,0.3333,3,2.1567,117.1667,124.6667,1.96,2.55,0.59
+BiCuSO,Bizmut bakır sulfo oksit,Mixed-anion,S,Tetragonal ZrCuSiAs,1.1,Direct,Tauc plot,Zhao et al. 2010,4,2,1,0.3333,3,2.1667,101.53,120.0,1.96,2.58,0.62
+LaCuSeO,Lantan bakır seleno oksit,Mixed-anion,Se,Tetragonal ZrCuSiAs,2.77,Direct,Optical absorption,Hiramatsu et al. 2003,4,2,1,0.3333,3,1.85,93.81,124.6667,1.5,2.55,1.05
+LaCuSO,Lantan bakır sulfo oksit,Mixed-anion,S,Tetragonal ZrCuSiAs,3.1,Direct,Optical absorption,Hiramatsu et al. 2003,4,2,1,0.3333,3,1.86,78.1733,120.0,1.5,2.58,1.08
+BaCuSeF,Baryum bakır seleno florür,Mixed-anion,Se,Tetragonal,3.2,Direct,Optical absorption,Yanagi et al. 2006,4,2,1,0.3333,3,1.78,93.2833,135.3333,1.395,2.55,1.155
+BaCuSF,Baryum bakır sulfo florür,Mixed-anion,S,Tetragonal,3.6,Direct,Optical absorption,Yanagi et al. 2006,4,2,1,0.3333,3,1.79,77.6467,130.6667,1.395,2.58,1.185
